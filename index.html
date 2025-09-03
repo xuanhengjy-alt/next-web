@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>多功能工具站 | 首页</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="description" content="翻译、图片拼接、图片抠图 三大工具入口。">
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <header class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex items-center justify-between">
+        <a href="index.html" class="text-xl font-semibold">工具合集</a>
+        <nav class="flex items-center gap-3 text-sm">
+            <a href="translation/index.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">翻译</a>
+            <a href="test/index.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">图片拼接</a>
+            <a href="koutu/index.html" class="px-3 py-2 rounded-lg hover:bg-slate-100">图片抠图</a>
+        </nav>
+    </header>
+
+    <main class="relative isolate overflow-hidden">
+        <div class="absolute inset-x-0 -top-40 -z-10 transform-gpu blur-3xl" aria-hidden="true">
+            <div class="relative left-1/2 aspect-[1155/678] w-[72rem] -translate-x-1/2 bg-gradient-to-tr from-indigo-300 to-purple-300 opacity-30 sm:left-[calc(50%-40rem)] sm:w-[110rem]" style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"></div>
+        </div>
+
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 text-center">
+            <h1 class="text-4xl sm:text-6xl font-semibold tracking-tight">你的轻量生产力工具箱</h1>
+            <p class="mt-4 text-slate-600">覆盖翻译、多图拼接与AI抠图，全部本地运行或调用公开服务。</p>
+            <div class="mt-8 flex items-center justify-center gap-3">
+                <a href="translation/index.html" class="inline-flex h-11 items-center rounded-xl bg-indigo-600 px-5 text-white hover:bg-indigo-500">立即翻译</a>
+                <a href="test/index.html" class="inline-flex h-11 items-center rounded-xl border border-slate-200 px-5 hover:bg-slate-50">拼接图片</a>
+                <a href="koutu/index.html" class="inline-flex h-11 items-center rounded-xl border border-slate-200 px-5 hover:bg-slate-50">AI抠图</a>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <a href="translation/index.html" class="block bg-white/70 backdrop-blur supports-[backdrop-filter]:bg-white/60 border border-slate-200 rounded-2xl p-5 hover:shadow">
+                <h2 class="text-lg font-medium">翻译</h2>
+                <p class="mt-2 text-slate-600 text-sm">输入中文，输出繁体、英语、法语、德语、西语。</p>
+            </a>
+            <a href="test/index.html" class="block bg-white/70 backdrop-blur supports-[backdrop-filter]:bg-white/60 border border-slate-200 rounded-2xl p-5 hover:shadow">
+                <h2 class="text-lg font-medium">图片拼接</h2>
+                <p class="mt-2 text-slate-600 text-sm">多图横/纵拼接，设置间距颜色与背景，一键下载。</p>
+            </a>
+            <a href="koutu/index.html" class="block bg-white/70 backdrop-blur supports-[backdrop-filter]:bg-white/60 border border-slate-200 rounded-2xl p-5 hover:shadow">
+                <h2 class="text-lg font-medium">图片抠图</h2>
+                <p class="mt-2 text-slate-600 text-sm">本地人像抠图，或使用 remove.bg Key 进行通用抠图。</p>
+            </a>
+        </section>
+    </main>
+
+    <footer class="text-center text-slate-500 text-sm py-8">© 2025 工具合集</footer>
+</body>
+</html>
+
+
